@@ -51,12 +51,23 @@ I wrote an automated test that generates **20 maps across five habitats** and ex
 
 **Unreal Engine 5 · C++ · Blueprints · Blender**
 
+This psychological horror prototype revisits an underwater station over four loops. I coordinated story events with lighting, sound and checkpoints.
+
+<p align="center">
+  <img src="images/shift-station.gif" width="544" alt="The access light turns green and a pressure door opens onto a blue-lit corridor">
+</p>
+
+*Station blockout in Unreal. I scripted the prologue briefing event and player movement in a test build to capture the access light, pressure door and corridor in one take.*
+
+<details>
+<summary>View the station lighting pass and the Blender creature study</summary>
+
 <p>
   <img src="images/shift-station.png" width="48%" alt="An early lighting pass inside the underwater station">
   <img src="images/shift-manta.png" width="48%" alt="Three-quarter view of the manta creature tracking a target">
 </p>
 
-This psychological horror prototype revisits an underwater station over four loops. I coordinated story events with lighting, sound and checkpoints. The two images above show an early in-engine lighting pass and a separate Blender rig study.
+</details>
 
 **How do you review a blink?** I split the creature work into modelling, rigging and animation tasks. I used fixed poses to compare gaze direction, diagonal movement, eyelid contact and full closure. The later eye study uses 13 shape keys per eyelid. Checking contact and closure on separate frames made it easier to spot gaps.
 
